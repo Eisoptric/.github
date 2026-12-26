@@ -38,7 +38,7 @@ Small language models we train from scratch, to be released with every checkpoin
 | Tool | What it is | |
 | --- | --- | --- |
 | [**Eisoptric Workbench**](https://github.com/Eisoptric/Workbench) | The open-source workbench we use for experiments and interpretability: questions, code, every sample and the model's insides, kept together. Apache 2.0. | [Releases](https://github.com/Eisoptric/Workbench/releases) · [Page](https://eisoptric.com/app) |
-| **Eisoptric MCP** | The gateway we needed before letting agents act on their own: every tool call under policy, approval and audit. Free. | [Page](https://eisoptric.com/mcp) · [Console](https://dashboard.saturn-core.com) |
+| **Eisoptric MCP** | The gateway we needed before letting agents act on their own: every tool call under policy, approval and audit. Free. | [Page](https://eisoptric.com/mcp) |
 
 ## Contact
 
