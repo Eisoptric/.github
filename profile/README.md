@@ -6,7 +6,7 @@
 
 **An independent AI research project on how models learn, and what they compute.**
 
-[eisoptric.com](https://eisoptric.com) · [Research](https://eisoptric.com/research) · [Lilith](https://eisoptric.com/lilith) · [About](https://eisoptric.com/about) · [中文](https://eisoptric.com/zh)
+[eisoptric.com](https://eisoptric.com) · [Research](https://eisoptric.com/research) · [Shoggoth](https://eisoptric.com/shoggoth) · [About](https://eisoptric.com/about) · [中文](https://eisoptric.com/zh)
 
 </div>
 
@@ -27,11 +27,11 @@ Eisoptric was founded by Rick Weng in Taiwan, who is for now its only researcher
 
 Research notes are in progress and will be published at [eisoptric.com/research](https://eisoptric.com/research), each with its code and data.
 
-## Lilith
+## Shoggoth
 
-Small language models we train from scratch, to be released with every checkpoint, the exact data order and the training code, so that how a model learns can be studied rather than guessed. The Lilim are their smaller siblings, varying one thing at a time.
+Small language models we train from scratch, to be released with every checkpoint, the exact data order and the training code, so that how a model learns can be studied rather than guessed. Smaller controlled variants change one thing at a time.
 
-**Status:** in preparation. No model has been released yet. [About Lilith →](https://eisoptric.com/lilith)
+**Status:** in preparation. No model has been released yet. [About Shoggoth →](https://eisoptric.com/shoggoth)
 
 ## Tools from our work
 
