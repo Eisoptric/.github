@@ -4,7 +4,7 @@
 
 # Eisoptric
 
-**An independent AI research project on how models learn, and what they compute.**
+**Eisoptric LLC is an independent AI research company studying how models learn, and what they compute.**
 
 [eisoptric.com](https://eisoptric.com) · [Research](https://eisoptric.com/research) · [Shoggoth](https://eisoptric.com/shoggoth) · [About](https://eisoptric.com/about) · [中文](https://eisoptric.com/zh)
 
@@ -15,7 +15,7 @@
 
 The name comes from the Greek *eisoptron*, a mirror: *eis*, into, and *opt-*, to see. A trained model knows something nobody wrote down, and acts on it. Eisoptric's work is to look into it: how it forms during training, what the network computes with it, and how to keep what the model does within rules people set.
 
-Eisoptric was founded by Rick Weng in Taiwan, who is for now its only researcher. It is not part of a company or university.
+Rick Weng (Founder & Researcher) founded Eisoptric in Taiwan. Eisoptric LLC is registered in Wyoming, United States, and conducts its research in Taiwan.
 
 ## What we study
 
