@@ -4,7 +4,7 @@
 
 # Eisoptric
 
-**Eisoptric LLC is an independent AI research company studying how models learn, and what they compute.**
+**Eisoptric is an independent AI research company studying how models learn, and what they compute.**
 
 [eisoptric.com](https://eisoptric.com) · [Research](https://eisoptric.com/research) · [Shoggoth](https://eisoptric.com/shoggoth) · [About](https://eisoptric.com/about) · [中文](https://eisoptric.com/zh)
 
